@@ -7,7 +7,7 @@
 <p align="center">
   <strong>A community-driven Monero wallet for Windows.</strong>
 </p>
-
+redmi
 <p align="center">
   Fast · Non-custodial · Open source
 </p>
